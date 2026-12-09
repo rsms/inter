@@ -306,5 +306,9 @@ sub bracketleft.case @All @All @All @All bracketright' by bracketright.case;
 sub bracketleft.case @All @All @All @All @All bracketright' by bracketright.case;
 sub bracketleft.case @All @All @All @All @All @All bracketright' by bracketright.case;
 
+lookup AsteriskPair {
+  sub asterisk.case @UC asterisk' by asterisk.case;
+} AsteriskPair;
+
 # END case
 # -------------------------------------------------------------------------------------
