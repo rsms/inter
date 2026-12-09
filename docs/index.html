@@ -24,7 +24,11 @@ for c in site.data.languages %}{%
 endfor -%}
 <style type="text/css">
 
-body { overflow-x: hidden }
+body {
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
 
 h1.title {
   font-size: 6rem;
